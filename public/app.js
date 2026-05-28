@@ -61,6 +61,14 @@ document.addEventListener('DOMContentLoaded', () => {
       totalEl.textContent = total + ' €';
       totalEl.style.opacity = '1';
     }, 100);
+
+    // Actualizar enlace WhatsApp con las opciones elegidas
+    const waBtn = document.querySelector('.calc-wa');
+    if (waBtn) {
+      const evalText = evalSelected ? '%0A➕ Evaluación inicial (+35 €)' : '';
+      const msg = `Hola%20Alba,%20quiero%20pedir%20presupuesto.%0A%0A📋 *Mis%20opciones:*%0A🐶 Servicio:%20${encodeURIComponent(selectedName)}%0A🔁 Sesiones:%20${sessions}%0A${evalText}%0A💰 Total%20estimado:%20${total}%20€%0A%0A¿Podemos%20hablarlo?`;
+      waBtn.href = `https://wa.me/34674833965?text=${msg}`;
+    }
   }
 
   document.querySelectorAll('#calc-service .calc-opt').forEach(btn => {
