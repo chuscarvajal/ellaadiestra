@@ -710,6 +710,10 @@ p { color: var(--text-mid); }
 
   .servicios-grid { grid-template-columns: 1fr; }
   .contacto-grid { grid-template-columns: 1fr; }
+  .calc-grid { grid-template-columns: 1fr; }
+  .calc-options { grid-template-columns: 1fr; }
+  .calc-summary { position: static; }
+  .summary-total strong { font-size: 1.8rem; }
 
   .nav-menu {
     position: fixed;
