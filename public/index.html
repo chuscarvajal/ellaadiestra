@@ -218,6 +218,75 @@
     </div>
   </section>
 
+  <!-- CALCULADORA -->
+  <section class="calculadora section section-alt" id="calculadora">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Calcula tu presupuesto</span>
+        <h2>¿Cuánto cuesta <em>educar a tu perro</em>?</h2>
+        <p>Selecciona el servicio y el número de sesiones para ver una estimación orientativa. Contacta para confirmar precio exacto.</p>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-left">
+          <div class="calc-block">
+            <label class="calc-label">Tipo de servicio</label>
+            <div class="calc-options" id="calc-service">
+              <button class="calc-opt selected" data-price="55" data-name="Sesión individual">Sesión individual<span>55 €</span></button>
+              <button class="calc-opt" data-price="50" data-name="Educación cachorros">Educación cachorros<span>50 €/ses.</span></button>
+              <button class="calc-opt" data-price="60" data-name="Problemas de conducta">Problemas de conducta<span>60 €/ses.</span></button>
+              <button class="calc-opt" data-price="45" data-name="Paseo educativo">Paseo educativo<span>45 €</span></button>
+            </div>
+          </div>
+          <div class="calc-block">
+            <label class="calc-label">Número de sesiones: <strong id="num-sessions-label">1</strong></label>
+            <input type="range" id="sessions-range" min="1" max="12" value="1" class="calc-range" />
+            <div class="calc-range-labels"><span>1 sesión</span><span>12 sesiones</span></div>
+          </div>
+          <div class="calc-block">
+            <label class="calc-label">Extras opcionales</label>
+            <div class="calc-addons">
+              <button class="calc-addon" id="addon-eval" data-price="35">
+                <span class="addon-check">✓</span>Evaluación inicial <em>+35 €</em>
+              </button>
+              <button class="calc-addon" id="addon-followup" data-price="0">
+                <span class="addon-check">✓</span>Seguimiento por WhatsApp <em>Incluido</em>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="calc-right">
+          <div class="calc-summary">
+            <div class="summary-header">Tu estimación</div>
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span id="summary-service-name">Sesión individual</span>
+                <span id="summary-service-price">55 €</span>
+              </div>
+              <div class="summary-row">
+                <span id="summary-sessions-label">× 1 sesión</span>
+                <span id="summary-sessions-price">55 €</span>
+              </div>
+              <div class="summary-row" id="summary-eval-row" style="display:none">
+                <span>Evaluación inicial</span>
+                <span>+35 €</span>
+              </div>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-total">
+              <span>Total estimado</span>
+              <strong id="calc-total">55 €</strong>
+            </div>
+            <p class="summary-note">* Precios orientativos. Contacta para confirmar el presupuesto exacto según tu caso.</p>
+            <a href="https://wa.me/34674833965?text=Hola%20Alba,%20me%20interesa%20pedir%20presupuesto%20para%20sesiones%20de%20educación%20canina." class="btn btn-primary calc-wa" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.523 5.836L.057 23.882l6.21-1.63A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.896 0-3.67-.502-5.207-1.382l-.374-.22-3.684.967.985-3.596-.243-.38A9.961 9.961 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Pedir presupuesto a Alba
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- RESEÑAS -->
   <section class="resenas section section-alt" id="reseñas">
     <div class="container">
